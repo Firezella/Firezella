@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Firezella</h1>
-<h3 align="center">Frontend Developer & Game Developer from Morocco 🇲🇦</h3>
+<h3 align="center">Frontend and Backend Developer & Game Developer from Morocco 🇲🇦</h3>
 
 <p align="center">
   🚀 Passionate about building interactive web experiences and creating games
